@@ -96,6 +96,7 @@
 * Автор японського емулятора R800 MSX для BTRON <a href="https://msx.btron.pro/">msx.btron.pro</a> (2026)
 * Автор масштабованої векторної мікропроцесорної архітектури BX FPGA RTL <a href="https://bx.btron.pro/">bx.btron.pro</a> (2026)
 * Автор мінімалістичної C99 run-time бібліотеки для векторних ядер і RTOS <a href="https://rt.btron.pro/">rt.btron.pro</a> (2026)
+* Автор дидактичних матеріалів для учнів старших класів ЗОШ <a href="https://edu.btron.pro/">edu.btron.pro</a> (2026)
 
 # Авторські твори після 2026 року
 
